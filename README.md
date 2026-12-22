@@ -1,4 +1,4 @@
-# FRANCO ADRIAN MORICHETTI — MFA DESIGN × SISCAM
+# FRANCO ADRIAN MORICHETTI — MFA DESIGN - SISCAM
 ### Applied AI Engineer | Building offline AI systems that work in the real world
 
 > I don't build demos. I build systems that work — offline, in real businesses, with real cash, inventory, scheduling and industrial monitoring.
